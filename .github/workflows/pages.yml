@@ -63,7 +63,7 @@ jobs:
           sudo apt-get install -y g++ pkg-config libx11-dev libasound2-dev libudev-dev lld
 
       - name: Install rust toolchain
-        uses: dtolnay/rust-toolchain@1.100.1
+        uses: dtolnay/rust-toolchain@1.101.0
         with:
           targets: wasm32-unknown-unknown
 
@@ -98,7 +98,7 @@ jobs:
 
       # Upload the build and deploy it to GitHub Pages.
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: 'dist/'
 
